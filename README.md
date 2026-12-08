@@ -10,6 +10,8 @@ I'm a full-stack engineer from Rio de Janeiro and I've been coding for almost 20
 
 I'm open to senior roles and contracts with flexible hours, especially in video, ad tech or product engineering.
 
+💼 I also run [Calleia](https://calleia.com.br), a software development and consulting company I own with my husband. We build web and mobile apps, advise on architecture and technical decisions, and review websites for real issues with clear priorities and practical fixes.
+
 ---
 
 #### What I'm building
